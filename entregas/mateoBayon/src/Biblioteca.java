@@ -2,11 +2,15 @@ class Usuario {
     private String nombre;
     private String DNI;
     private String direccion;
-    
+
     public Usuario(String nombre, String DNI, String direccion) {}
 }
 
 class Libro {
+    private String titulo;
+    private String autor;
+    private int codigoUnico;
+
     public Libro(String titulo, String autor, int codigoUnico) {}
 }
 
