@@ -24,6 +24,11 @@ class Prestamo {
 }
 
 class Biblioteca {
+    private String nombre;
+    private Libro[] libros;
+    private Usuario[] usuarios;
+    private Prestamo[] prestamos;
+
     public void crearBiblioteca(String nombre) {}
     public boolean registrarPrestamos(String fPrestamo, String fLimite) { return false; }
     public Prestamo[] consultarPrestamos(String Nombre, String Titulo, String fPrestamo, String fDevolucion) { return null; }   
