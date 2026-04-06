@@ -44,4 +44,16 @@ class Cliente {
         this.email = email;
         this.direccion = direccion;
     }
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public String getDireccion() {
+        return direccion;
+    }
+}
 
