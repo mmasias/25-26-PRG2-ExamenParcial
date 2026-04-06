@@ -149,3 +149,33 @@ class Tienda {
 public class Main {
 
     public static void main(String[] args) {
+                Tienda tienda = new Tienda("TechStore Online");
+
+        Producto P1 = new Producto("L001", "Laptop HP", 800, 10);
+        Producto P2 = new Producto("M001", "Monitor Samsung", 200, 15);
+        Producto P3 = new Producto("T001", "Teclado Logitech", 50, 20);
+
+        tienda.agregarProducto(P1);
+        tienda.agregarProducto(P2);
+        tienda.agregarProducto(P3);
+
+        Cliente C1 = new Cliente("Carlos Ruiz", "carlos@email.com", "Madrid");
+        Cliente C2 = new Cliente("Ana Martínez", "ana@email.com", "Barcelona");
+
+        tienda.agregarCliente(C1);
+        tienda.agregarCliente(C2);
+
+        Pedido Pedido1 = tienda.crearPedido(C1);
+
+        tienda.agregarProductoPedido(Pedido1, P1);
+        tienda.agregarProductoPedido(Pedido1, P2);
+
+        Pedido1.cambiarEstado(EstadoPedido.ENVIADO);
+
+        Pedido Pedido2 = tienda.crearPedido(C2);
+
+        tienda.agregarProductoPedido(Pedido2, P3);
+
+    }
+}
+
