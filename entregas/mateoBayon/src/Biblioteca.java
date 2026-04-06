@@ -1,0 +1,18 @@
+class Usuario {
+    public Usuario(String nombre, String DNI, String direccion) {}
+}
+
+class Libro {
+    public Libro(String titulo, String autor, int codigoUnico) {}
+}
+
+class Prestamo {
+    public Prestamo(String fPrestamo, String fDevolucion, String fLimite) {}
+    public int calcularRetraso () { return 0; }
+}
+
+class Biblioteca {
+    public void crearBiblioteca(String nombre) {}
+    public boolean registrarPrestamos(String fPrestamo, String fLimite) { return false; }
+    public Prestamo[] consultarPrestamos(String Nombre, String Titulo, String fPrestamo, String fDevolucion) { return null; }   
+}
