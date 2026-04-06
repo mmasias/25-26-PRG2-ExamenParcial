@@ -77,7 +77,13 @@ public class Fiesta {
     }
 
     public double getCostosTotalMenu() {
-        return 0.0;
+        double total = 0.0;
+
+        for (ItemMenu item : menu) {
+            total += item.getCosto();
+        }
+
+        return total;
     }
 
     private Invitado buscarInvitadoPorTelefono(String telefono) {
