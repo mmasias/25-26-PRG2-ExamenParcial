@@ -12,10 +12,6 @@ public class Gimnasio {public class Gimnasio {
         this.reservas = new Reserva[100];
         this.numeroReservas = 0;
     }
-    
-    public Gimnasio(String nombre) {
-        this.nombre = nombre;
-    }
 
     public void inscribirSocio(Socio socio) {
     }
