@@ -20,6 +20,9 @@ public class Fiesta {
     }
 
     public void agregarInvitado(Invitado invitado) {
+        if (invitado != null) {
+            invitados.add(invitado);
+        }
     }
 
     public void enviarInvitaciones() {
