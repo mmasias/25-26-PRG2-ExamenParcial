@@ -56,4 +56,9 @@ class Cliente {
         return direccion;
     }
 }
+enum EstadoPedido {
+    ENVIADO,
+    PENDIENTE,
+    ENTREGADO
+}
 
