@@ -12,6 +12,12 @@ public class Main {
         Invitado maria = new Invitado("María López", "600123456");
         Invitado pedro = new Invitado("Pedro Sánchez", "600789012");
         Invitado laura = new Invitado("Laura García", "600345678");
+
+        fiesta.agregarInvitado(maria);
+        fiesta.agregarInvitado(pedro);
+        fiesta.agregarInvitado(laura);
+
+        fiesta.enviarInvitaciones();
     }
 
     private static void mostrarEstado(Invitado invitado) {
