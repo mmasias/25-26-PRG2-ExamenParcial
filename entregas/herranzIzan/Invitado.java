@@ -1,7 +1,12 @@
 public class Invitado {
 
+    private enum Estado {
+        PENDIENTE, CONFIRMADO, RECHAZADO
+    }
+
     private String nombre;
     private String telefono;
+    private Estado estado;
 
     public Invitado(String nombre, String telefono) {
     }
