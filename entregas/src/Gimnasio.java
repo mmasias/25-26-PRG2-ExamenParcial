@@ -55,6 +55,14 @@ public class Gimnasio {public class Gimnasio {
     }
 
     public void consultarOcupacion(Actividad actividad) {
+        assert actividad != null;
+        int ocupacionTotal = 0;
+        for (int i = 0; i < numeroReservas; i++) {
+            if (reservas[i].esDeActividad(actividad)) {
+                ocupacionTotal++;
+            }
+        }
+        System.out.println("Ocupacion actual de la actividad: " + ocupacionTotal);
     }
 
     public void mostrar() {
