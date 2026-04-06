@@ -66,5 +66,6 @@ public class Gimnasio {public class Gimnasio {
     }
 
     public void mostrar() {
+        System.out.println(nombre);
     }
 }
