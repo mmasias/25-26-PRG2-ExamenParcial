@@ -25,6 +25,12 @@ public class Gimnasio {public class Gimnasio {
     }
 
     public void hacerReserva(Socio socio, Actividad actividad, Fecha fecha) {
+        assert socio != null && actividad != null && fecha != null;
+        if (numeroReservas < reservas.length) {
+            Reserva nuevaReserva = new Reserva(socio, actividad, fecha);
+            reservas[numeroReservas] = nuevaReserva;
+            numeroReservas++;
+        }
     }
 
     public void cancelarReserva(Socio socio, Actividad actividad, Fecha fecha) {
