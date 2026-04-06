@@ -2,6 +2,8 @@ public class Gimnasio {
     private String nombre;
     private Socio[] socios;
     private int numeroSocios;
+    private Actividad[] actividades;
+    private int numeroActividades;
     private Reserva[] reservas;
     private int numeroReservas;
 
@@ -9,6 +11,8 @@ public class Gimnasio {
         this.nombre = nombre;
         this.socios = new Socio[100];
         this.numeroSocios = 0;
+        this.actividades = new Actividad[100];
+        this.numeroActividades = 0;
         this.reservas = new Reserva[100];
         this.numeroReservas = 0;
     }
@@ -22,6 +26,11 @@ public class Gimnasio {
     }
 
     public void agregarActividad(Actividad actividad) {
+        assert actividad != null;
+        if (numeroActividades < actividades.length) {
+            actividades[numeroActividades] = actividad;
+            numeroActividades++;
+        }
     }
 
     public void hacerReserva(Socio socio, Actividad actividad, Fecha fecha) {
