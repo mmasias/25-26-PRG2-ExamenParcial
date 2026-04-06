@@ -21,5 +21,8 @@ public class Sala {
     public Sala clone() {
         return new Sala(this);
     }
+
+    public int Id() { return numero; }
+    public int Capacidad() { return capacidad; }
 }
 

@@ -27,4 +27,9 @@ public class Pelicula {
     public Pelicula clone() {
         return new Pelicula(this);
     }
+
+    public String Titulo() { return titulo; }
+    public String Director() { return director; }
+    public int Duracion() { return duracion; }
+    public String Clasificacion() { return clasificaciónEdad; }
 }

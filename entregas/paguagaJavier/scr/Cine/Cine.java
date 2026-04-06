@@ -29,8 +29,8 @@ public class Cine {
     }
 
     public boolean estaSalaDisponible(Sala sala, String horario) {
-        for (Proyeccion p : proyecciones) {
-            if (p.Sala().Id() == sala.Id() && p.fechaHora().equals(horario)) {
+        for (Proyeccion proyeccion : proyecciones) {
+            if (proyeccion.Sala().Id() == sala.Id() && proyeccion.fechaHora().equals(horario)) {
                 return false;
             }
         }
@@ -39,9 +39,9 @@ public class Cine {
 
     public double calcularRecaudacionPelicula(String tituloPelicula) {
         double total = 0;
-        for (Proyeccion proyyeccion : proyecciones) {
-            if (proyyeccion.Pelicula().Titulo().equalsIgnoreCase(tituloPelicula)) {
-                total += proyyeccion.PrecioEntrada() * proyyeccion.EntradasVendidas();
+        for (Proyeccion proyeccion : proyecciones) {
+            if (proyeccion.Pelicula().Titulo().equalsIgnoreCase(tituloPelicula)) {
+                total += proyeccion.PrecioEntrada() * proyeccion.EntradasVendidas();
             }
         }
         return total;
