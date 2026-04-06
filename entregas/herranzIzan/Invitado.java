@@ -23,11 +23,11 @@ public class Invitado {
     }
 
     public boolean estaConfirmado() {
-        return false;
+        return estado == Estado.CONFIRMADO;
     }
 
     public boolean estaRechazado() {
-        return false;
+        return estado == Estado.RECHAZADO;
     }
 
     public String getTelefono() {
