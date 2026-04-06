@@ -1,4 +1,14 @@
+import java.util.ArrayList;
+
 public class Fiesta {
+
+    private String nombre;
+    private String fecha;
+    private String lugar;
+    private int aforo;
+
+    private ArrayList<Invitado> invitados;
+    private ArrayList<ItemMenu> menu;
 
     public Fiesta(String nombre, String fecha, String lugar, int aforo) {
     }
