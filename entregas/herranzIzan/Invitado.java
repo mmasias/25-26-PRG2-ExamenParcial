@@ -9,6 +9,9 @@ public class Invitado {
     private Estado estado;
 
     public Invitado(String nombre, String telefono) {
+        this.nombre = nombre;
+        this.telefono = telefono;
+        this.estado = Estado.PENDIENTE;
     }
 
     public void confirmar() {
@@ -26,10 +29,10 @@ public class Invitado {
     }
 
     public String getTelefono() {
-        return "";
+        return telefono;
     }
 
     public String getNombre() {
-        return "";
+        return nombre;
     }
 }
