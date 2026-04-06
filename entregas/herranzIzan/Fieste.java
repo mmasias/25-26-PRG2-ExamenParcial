@@ -20,7 +20,7 @@ public class Fiesta {
     }
 
     public void agregarInvitado(Invitado invitado) {
-        if (invitado != null) {
+        if (invitado != null && buscarInvitadoPorTelefono(invitado.getTelefono()) == null) {
             invitados.add(invitado);
         }
     }
