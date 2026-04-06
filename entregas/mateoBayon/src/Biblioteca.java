@@ -1,4 +1,8 @@
 class Usuario {
+    private String nombre;
+    private String DNI;
+    private String direccion;
+    
     public Usuario(String nombre, String DNI, String direccion) {}
 }
 
