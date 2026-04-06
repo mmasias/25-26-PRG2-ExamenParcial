@@ -33,6 +33,21 @@ public class Fiesta {
     }
 
     public void confirmarAsistencia(String telefono) {
+        Invitado invitado = buscarInvitadoPorTelefono(telefono);
+
+        if (invitado == null) {
+            return;
+        }
+
+        if (invitado.estaConfirmado()) {
+            return;
+        }
+
+        if (getNumeroConfirmados() < aforo) {
+            invitado.confirmar();
+        } else {
+            invitado.rechazar();
+        }
     }
 
     public void rechazarAsistencia(String telefono) {
