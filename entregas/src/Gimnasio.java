@@ -34,6 +34,21 @@ public class Gimnasio {public class Gimnasio {
     }
 
     public void cancelarReserva(Socio socio, Actividad actividad, Fecha fecha) {
+    assert socio != null && actividad != null && fecha != null;
+        boolean reservaEncontrada = false;
+        int indiceBusqueda = 0;
+
+        while (indiceBusqueda < numeroReservas && !reservaEncontrada) {
+            if (reservas[indiceBusqueda].coincide(socio, actividad, fecha)) {
+                reservaEncontrada = true;
+                for (int indiceDesplazamiento = indiceBusqueda; indiceDesplazamiento < numeroReservas - 1; indiceDesplazamiento++) {
+                    reservas[indiceDesplazamiento] = reservas[indiceDesplazamiento + 1];
+                }
+                reservas[numeroReservas - 1] = null;
+                numeroReservas--;
+            }
+            indiceBusqueda++;
+        }
     }
 
     public void realizarReserva(Socio socio, Actividad actividad, Fecha fecha) {
