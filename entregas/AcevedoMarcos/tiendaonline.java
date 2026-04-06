@@ -89,3 +89,24 @@ public void agregarProducto(Producto producto) {
 
         return total;
     }
+
+public Cliente getCliente() {
+        return cliente;
+    }
+
+    public List<Producto> getProductos() {
+        return productos;
+    }
+
+    public LocalDate getFecha() {
+        return fecha;
+    }
+
+    public EstadoPedido getEstado() {
+        return estado;
+    }
+
+    public void cambiarEstado(EstadoPedido estado) {
+        this.estado = estado;
+    }
+}
