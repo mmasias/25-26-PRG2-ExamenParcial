@@ -130,3 +130,19 @@ class Tienda {
     public void agregarCliente(Cliente cliente) {
         clientes.add(cliente);
     }
+    public Pedido crearPedido(Cliente cliente) {
+
+        Pedido pedido = new Pedido(cliente);
+        pedidos.add(pedido);
+
+        return pedido;
+    }
+
+    public void agregarProductoPedido(Pedido pedido, Producto producto) {
+
+        if (producto.getStock() > 0) {
+            pedido.agregarProducto(producto);
+            producto.actualizarStock(-1);
+        }
+    }
+}
