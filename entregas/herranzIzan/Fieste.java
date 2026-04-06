@@ -42,7 +42,15 @@ public class Fiesta {
     }
 
     public int getNumeroConfirmados() {
-        return 0;
+        int contador = 0;
+
+        for (Invitado invitado : invitados) {
+            if (invitado.estaConfirmado()) {
+                contador++;
+            }
+        }
+
+        return contador;
     }
 
     public double getCostosTotalMenu() {
