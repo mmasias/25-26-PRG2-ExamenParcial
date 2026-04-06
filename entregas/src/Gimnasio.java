@@ -1,4 +1,4 @@
-public class Gimnasio {public class Gimnasio {
+public class Gimnasio {
     private String nombre;
     private Socio[] socios;
     private int numeroSocios;
