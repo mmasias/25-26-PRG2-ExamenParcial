@@ -15,6 +15,10 @@ class Libro {
 }
 
 class Prestamo {
+    private String fPrestamo;
+    private String fDevolucion;
+    private String fLimite;
+
     public Prestamo(String fPrestamo, String fDevolucion, String fLimite) {}
     public int calcularRetraso () { return 0; }
 }
