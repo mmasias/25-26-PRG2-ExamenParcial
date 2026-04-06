@@ -110,3 +110,9 @@ public Cliente getCliente() {
         this.estado = estado;
     }
 }
+class Tienda {
+
+    private String nombre;
+    private List<Producto> productos;
+    private List<Cliente> clientes;
+    private List<Pedido> pedidos;
