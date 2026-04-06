@@ -49,6 +49,16 @@ class Biblioteca {
         this.prestamos = new Prestamo[100];
         contadorPrestamos = 0;
     }
-    public boolean registrarPrestamos(String fPrestamo, String fLimite) { return false; }
-    public Prestamo[] consultarPrestamos(String Nombre, String Titulo, String fPrestamo, String fDevolucion) { return null; }   
+    public boolean registrarPrestamos(String fPrestamo, String fLimite) { 
+        if (this.contadorPrestamos < 100) {
+            this.prestamos[contadorPrestamos] = new Prestamo(fPrestamo, null, fLimite);
+            this.contadorPrestamos++;
+            return true;
+        } else {
+            return false;
+        }
+    }
+    public Prestamo[] consultarPrestamos(String Nombre, String Titulo, String fPrestamo, String fDevolucion) { 
+        return null;
+    }   
 }
