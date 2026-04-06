@@ -123,3 +123,10 @@ class Tienda {
         clientes = new ArrayList<>();
         pedidos = new ArrayList<>();
     }
+    public void agregarProducto(Producto producto) {
+        productos.add(producto);
+    }
+
+    public void agregarCliente(Cliente cliente) {
+        clientes.add(cliente);
+    }
