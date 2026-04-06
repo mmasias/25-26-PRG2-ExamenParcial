@@ -15,9 +15,11 @@ public class Invitado {
     }
 
     public void confirmar() {
+        estado = Estado.CONFIRMADO;
     }
 
     public void rechazar() {
+        estado = Estado.RECHAZADO;
     }
 
     public boolean estaConfirmado() {
