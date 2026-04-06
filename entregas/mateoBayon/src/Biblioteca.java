@@ -40,8 +40,15 @@ class Biblioteca {
     private Libro[] libros;
     private Usuario[] usuarios;
     private Prestamo[] prestamos;
+    private int contadorPrestamos = 0;
 
-    public void crearBiblioteca(String nombre) {}
+    public void crearBiblioteca(String nombre) {
+        this.nombre = nombre;
+        this.libros = new Libro[100];
+        this.usuarios = new Usuario[100];
+        this.prestamos = new Prestamo[100];
+        contadorPrestamos = 0;
+    }
     public boolean registrarPrestamos(String fPrestamo, String fLimite) { return false; }
     public Prestamo[] consultarPrestamos(String Nombre, String Titulo, String fPrestamo, String fDevolucion) { return null; }   
 }
