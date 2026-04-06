@@ -17,6 +17,6 @@ public class ItemMenu {
     }
 
     public String getNombre() {
-        return "";
+        return nombre;
     }
 }
