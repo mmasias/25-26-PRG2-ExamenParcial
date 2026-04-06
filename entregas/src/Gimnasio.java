@@ -1,5 +1,20 @@
-public class Gimnasio {
+public class Gimnasio {public class Gimnasio {
+    private String nombre;
+    private Socio[] socios;
+    private int numeroSocios;
+    private Reserva[] reservas;
+    private int numeroReservas;
+
     public Gimnasio(String nombre) {
+        this.nombre = nombre;
+        this.socios = new Socio[100];
+        this.numeroSocios = 0;
+        this.reservas = new Reserva[100];
+        this.numeroReservas = 0;
+    }
+    
+    public Gimnasio(String nombre) {
+        this.nombre = nombre;
     }
 
     public void inscribirSocio(Socio socio) {
