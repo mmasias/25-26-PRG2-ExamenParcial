@@ -33,3 +33,9 @@ class Producto {
         stock += cantidad;
     }
 }
+class Cliente {
+
+    private String nombre;
+    private String email;
+    private String direccion;
+
