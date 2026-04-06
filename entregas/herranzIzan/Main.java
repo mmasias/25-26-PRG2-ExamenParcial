@@ -18,6 +18,14 @@ public class Main {
         fiesta.agregarInvitado(laura);
 
         fiesta.enviarInvitaciones();
+
+        fiesta.confirmarAsistencia("600123456");
+        fiesta.confirmarAsistencia("600789012");
+        fiesta.confirmarAsistencia("600345678");
+
+        fiesta.agregarItemMenu(new ItemMenu("Bebida", "Refresco cola", 20, 1.50));
+        fiesta.agregarItemMenu(new ItemMenu("Comida", "Pizza", 15, 8.00));
+        fiesta.agregarItemMenu(new ItemMenu("Bebida", "Agua mineral", 30, 0.80));
     }
 
     private static void mostrarEstado(Invitado invitado) {
