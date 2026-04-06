@@ -75,3 +75,17 @@ class Pedido {
         this.estado = EstadoPedido.PENDIENTE;
     }
 
+public void agregarProducto(Producto producto) {
+        productos.add(producto);
+    }
+
+    public double calcularTotal() {
+
+        double total = 0;
+
+        for (Producto p : productos) {
+            total += p.getPrecio();
+        }
+
+        return total;
+    }
