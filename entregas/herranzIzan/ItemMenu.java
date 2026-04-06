@@ -13,7 +13,7 @@ public class ItemMenu {
     }
 
     public double getCosto() {
-        return 0.0;
+        return unidades * precioUnitario;
     }
 
     public String getNombre() {
