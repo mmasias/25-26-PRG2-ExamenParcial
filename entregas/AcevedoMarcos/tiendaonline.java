@@ -68,3 +68,10 @@ class Pedido {
     private LocalDate fecha;
     private EstadoPedido estado;
 
+    public Pedido(Cliente cliente) {
+        this.cliente = cliente;
+        this.productos = new ArrayList<>();
+        this.fecha = LocalDate.now();
+        this.estado = EstadoPedido.PENDIENTE;
+    }
+
