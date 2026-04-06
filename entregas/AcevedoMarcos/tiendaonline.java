@@ -61,4 +61,10 @@ enum EstadoPedido {
     PENDIENTE,
     ENTREGADO
 }
+class Pedido {
+
+    private Cliente cliente;
+    private List<Producto> productos;
+    private LocalDate fecha;
+    private EstadoPedido estado;
 
