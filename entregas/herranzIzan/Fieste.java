@@ -51,6 +51,11 @@ public class Fiesta {
     }
 
     public void rechazarAsistencia(String telefono) {
+        Invitado invitado = buscarInvitadoPorTelefono(telefono);
+
+        if (invitado != null) {
+            invitado.rechazar();
+        }
     }
 
     public void agregarItemMenu(ItemMenu itemMenu) {
