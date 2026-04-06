@@ -44,4 +44,13 @@ public class Fiesta {
     public double getCostosTotalMenu() {
         return 0.0;
     }
+
+    private Invitado buscarInvitadoPorTelefono(String telefono) {
+        for (Invitado invitado : invitados) {
+            if (invitado.getTelefono().equals(telefono)) {
+                return invitado;
+            }
+        }
+        return null;
+    }
 }
