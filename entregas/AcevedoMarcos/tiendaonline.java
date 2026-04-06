@@ -116,3 +116,10 @@ class Tienda {
     private List<Producto> productos;
     private List<Cliente> clientes;
     private List<Pedido> pedidos;
+
+    public Tienda(String nombre) {
+        this.nombre = nombre;
+        productos = new ArrayList<>();
+        clientes = new ArrayList<>();
+        pedidos = new ArrayList<>();
+    }
