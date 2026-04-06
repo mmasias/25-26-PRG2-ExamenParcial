@@ -59,6 +59,9 @@ public class Fiesta {
     }
 
     public void agregarItemMenu(ItemMenu itemMenu) {
+        if (itemMenu != null) {
+            menu.add(itemMenu);
+        }
     }
 
     public int getNumeroConfirmados() {
