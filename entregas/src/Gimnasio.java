@@ -51,9 +51,6 @@ public class Gimnasio {public class Gimnasio {
         }
     }
 
-    public void realizarReserva(Socio socio, Actividad actividad, Fecha fecha) {
-    }
-
     public void consultarOcupacion(Actividad actividad) {
         assert actividad != null;
         int ocupacionTotal = 0;
