@@ -26,6 +26,10 @@ public class Fiesta {
     }
 
     public void enviarInvitaciones() {
+        for (Invitado invitado : invitados) {
+            System.out.println("Invitación enviada a " + invitado.getNombre() +
+                    " - Tel: " + invitado.getTelefono());
+        }
     }
 
     public void confirmarAsistencia(String telefono) {
