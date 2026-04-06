@@ -26,8 +26,28 @@ public class Main {
         fiesta.agregarItemMenu(new ItemMenu("Bebida", "Refresco cola", 20, 1.50));
         fiesta.agregarItemMenu(new ItemMenu("Comida", "Pizza", 15, 8.00));
         fiesta.agregarItemMenu(new ItemMenu("Bebida", "Agua mineral", 30, 0.80));
+
+        System.out.println();
+        System.out.println("Estado invitados:");
+        mostrarEstado(maria);
+        mostrarEstado(pedro);
+        mostrarEstado(laura);
+
+        System.out.println();
+        System.out.println("Confirmados: " + fiesta.getNumeroConfirmados());
+        System.out.println("Coste total del menú: " + fiesta.getCostosTotalMenu() + "€");
     }
 
     private static void mostrarEstado(Invitado invitado) {
+        String estado = "Pendiente";
+
+        if (invitado.estaConfirmado()) {
+            estado = "Confirmado";
+        } else if (invitado.estaRechazado()) {
+            estado = "Rechazado";
+        }
+
+        System.out.println(invitado.getNombre() + " - Tel: " +
+                invitado.getTelefono() + " - " + estado);
     }
 }
