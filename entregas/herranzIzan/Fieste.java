@@ -11,6 +11,12 @@ public class Fiesta {
     private ArrayList<ItemMenu> menu;
 
     public Fiesta(String nombre, String fecha, String lugar, int aforo) {
+        this.nombre = nombre;
+        this.fecha = fecha;
+        this.lugar = lugar;
+        this.aforo = aforo;
+        this.invitados = new ArrayList<>();
+        this.menu = new ArrayList<>();
     }
 
     public void agregarInvitado(Invitado invitado) {
