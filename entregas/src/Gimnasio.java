@@ -14,6 +14,11 @@ public class Gimnasio {public class Gimnasio {
     }
 
     public void inscribirSocio(Socio socio) {
+        assert socio != null;
+        if (numeroSocios < socios.length) {
+            socios[numeroSocios] = socio;
+            numeroSocios++;
+        }
     }
 
     public void agregarActividad(Actividad actividad) {
